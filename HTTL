@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Pizza Restaurant</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #fafafa;
+            color: #333;
+        }
+        header {
+            background: #1a1a1a;
+            color: #fff;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header img {
+            height: 60px;
+        }
+        header nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1601924582975-7e1a7a5a3f01') center/cover no-repeat;
+            height: 450px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+        }
+        .hero h1 {
+            font-size: 60px;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.7);
+        }
+        .section {
+            padding: 60px 40px;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .item {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .item h3 {
+            margin: 10px 0;
+        }
+        footer {
+            background: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://dummyimage.com/200x60/ffffff/000000&text=Pizza+Logo" alt="Pizza Logo" />
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Authentic Modern Pizza</h1>
+    </section>
+
+    <section id="menu" class="section">
+        <h2>Our Menu</h2>
+        <div class="menu-grid">
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1548365934-5f6a0f07b5d3" />
+                <h3>Margherita</h3>
+                <p>Fresh basil, mozzarella, tomato sauce.</p>
+            </div>
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be3c" />
+                <h3>Pepperoni</h3>
+                <p>Loaded with pepperoni + cheese blend.</p>
+            </div>
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1603079841381-33d7e8382faf" />
+                <h3>BBQ Chicken Pizza</h3>
+                <p>BBQ sauce, grilled chicken, onions.</p>
+            </div>
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5" />
+                <h3>Veggie Deluxe</h3>
+                <p>Mushrooms, peppers, olives, onions.</p>
+            </div>
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1628840042765-3562a1f169e8" />
+                <h3>Four Cheese</h3>
+                <p>Mozzarella, parmesan, ricotta, provolone.</p>
+            </div>
+            <div class="item">
+                <img src="https://images.unsplash.com/photo-1542281286-9e0a16bb7366" />
+                <h3>Meat Lovers</h3>
+                <p>Pepperoni, bacon, sausage.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p>
+            Welcome to our modern pizza restaurant where tradition meets creativity.
+            We use fresh ingredients and authentic flavors to create unforgettable pizzas.
+        </p>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>Email: info@modernpizza.com</p>
+        <p>Phone: +1 (555) 123‑4567</p>
+    </section>
+
+    <footer>
+        © 2025 Modern Pizza Restaurant.
+    </footer>
+</body>
+</html>
